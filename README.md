@@ -1,2 +1,3 @@
 # TechJava
-This is My first Git Repo
+This is My first Git Repo.
+Author - Shubhangi Patange
